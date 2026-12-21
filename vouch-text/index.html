@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Text your vouch | Candidate Collective</title>
+<meta name="description" content="Send a short text to the person you vouched for so they can accept and be seen.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <img class="logo" src="logo.png" alt="Candidate Collective" width="64" height="64">
+  </header>
+
+  <h1>Tell them you vouched.</h1>
+  <p class="lede">They only get seen once they accept. A quick text gets it done.</p>
+
+  <form id="f" autocomplete="off" novalidate>
+    <label for="referrer">Your first name</label>
+    <input id="referrer" name="referrer" type="text" inputmode="text" autocapitalize="words" autocomplete="given-name" placeholder="Sam">
+
+    <label for="person">Their first name</label>
+    <input id="person" name="person" type="text" inputmode="text" autocapitalize="words" placeholder="Maya">
+
+    <label for="role">Employer or role <span class="opt">optional</span></label>
+    <input id="role" name="role" type="text" autocapitalize="words" placeholder="Gabriel Kreuther">
+  </form>
+
+  <section aria-labelledby="pv">
+    <h2 id="pv">Your text</h2>
+    <p id="preview" class="preview" aria-live="polite"></p>
+  </section>
+
+  <div class="actions">
+    <button id="copy" class="btn primary" type="button" disabled>Copy text</button>
+    <a id="sms" class="btn" href="#" aria-disabled="true">Send by text</a>
+    <a id="wa" class="btn" href="#" target="_blank" rel="noopener" aria-disabled="true">Send by WhatsApp</a>
+  </div>
+  <p id="hint" class="hint">Add both first names to unlock the buttons.</p>
+
+  <footer class="foot">CandidateCollective.com</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
