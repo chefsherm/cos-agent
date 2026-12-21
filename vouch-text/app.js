@@ -23,7 +23,7 @@
     prev.innerHTML =
       'Hey ' + (p ? esc(p) : ph('[Their name]')) +
       ', I just vouched for you on Candidate Collective' + (e ? ' for ' + esc(e) : '') +
-      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so employers can see you. - ' +
+      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so employers can see you. -&nbsp;' +
       (r ? esc(r) : ph('[Your name]'));
 
     copyBtn.disabled = !ready;
