@@ -1,0 +1,26 @@
+:root{--gold:#B8963E;--ink:#0b0b0c;--mute:#6b6b70;--line:#e6e6e8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:520px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 24px max(40px,env(safe-area-inset-bottom))}
+.top{display:flex;justify-content:center;padding:8px 0 28px}
+.logo{height:56px;width:auto;display:block}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.lede{color:var(--mute);margin:0 0 36px}
+label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:0 0 8px}
+.opt{color:var(--mute);font-weight:500;text-transform:none;letter-spacing:0;margin-left:6px}
+input{width:100%;font:inherit;font-size:17px;padding:15px 0;border:0;border-bottom:1.5px solid var(--line);border-radius:0;background:transparent;color:var(--ink);margin-bottom:26px;outline:none;transition:border-color .15s}
+input::placeholder{color:#b5b5ba}
+input:focus{border-bottom-color:var(--gold)}
+h2{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin:14px 0 12px}
+.preview{margin:0 0 28px;padding:4px 0 4px 18px;border-left:3px solid var(--gold);font-size:18px;line-height:1.55;overflow-wrap:anywhere}
+.ph{color:#a0a0a6}
+.actions{display:grid;gap:12px}
+.btn{display:block;width:100%;min-height:58px;padding:16px;text-align:center;text-decoration:none;font:inherit;font-weight:600;font-size:17px;color:var(--ink);background:#fff;border:1.5px solid var(--ink);border-radius:14px;cursor:pointer;-webkit-appearance:none;appearance:none}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#000;font-size:19px;min-height:64px}
+.btn:active{transform:scale(.99)}
+.btn:disabled,.btn[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hint{color:var(--mute);font-size:14px;text-align:center;margin:16px 0 0;min-height:21px}
+.foot{margin-top:56px;text-align:center;font-size:14px;color:var(--mute);letter-spacing:.02em}
+@media (min-width:600px){.wrap{padding-top:56px}}
