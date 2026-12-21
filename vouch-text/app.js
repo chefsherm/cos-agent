@@ -13,7 +13,7 @@
   function build(r, p, e) {
     return 'Hey ' + p + ', I just vouched for you on Candidate Collective' +
       (e ? ' for ' + e : '') +
-      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so they can see you. - ' + r;
+      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so employers can see you. - ' + r;
   }
 
   function update() {
@@ -23,7 +23,7 @@
     prev.innerHTML =
       'Hey ' + (p ? esc(p) : ph('[Their name]')) +
       ', I just vouched for you on Candidate Collective' + (e ? ' for ' + esc(e) : '') +
-      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so they can see you. - ' +
+      '. Sign in at CandidateCollective.com, go to Vouches, then Action Items, and tap Accept so employers can see you. - ' +
       (r ? esc(r) : ph('[Your name]'));
 
     copyBtn.disabled = !ready;
