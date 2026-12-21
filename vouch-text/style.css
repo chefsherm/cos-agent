@@ -24,3 +24,4 @@ h2{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
 .hint{color:var(--mute);font-size:14px;text-align:center;margin:16px 0 0;min-height:21px}
 .foot{margin-top:56px;text-align:center;font-size:14px;color:var(--mute);letter-spacing:.02em}
 @media (min-width:600px){.wrap{padding-top:56px}}
+.nb{white-space:nowrap}
